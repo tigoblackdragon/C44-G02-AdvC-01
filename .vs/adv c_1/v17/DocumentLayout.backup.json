@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ahmed.taghyan\\source\\repos\\adv c_1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{072EE52E-6DE2-4BDC-834A-642F13D1EE63}|adv c_1\\adv c_1.csproj|c:\\users\\ahmed.taghyan\\source\\repos\\adv c_1\\adv c_1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{072EE52E-6DE2-4BDC-834A-642F13D1EE63}|adv c_1\\adv c_1.csproj|solutionrelative:adv c_1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{072EE52E-6DE2-4BDC-834A-642F13D1EE63}|adv c_1\\adv c_1.csproj|c:\\users\\ahmed.taghyan\\source\\repos\\adv c_1\\adv c_1\\stringhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{072EE52E-6DE2-4BDC-834A-642F13D1EE63}|adv c_1\\adv c_1.csproj|solutionrelative:adv c_1\\stringhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{072EE52E-6DE2-4BDC-834A-642F13D1EE63}|adv c_1\\adv c_1.csproj|c:\\users\\ahmed.taghyan\\source\\repos\\adv c_1\\adv c_1\\fixedsizelist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{072EE52E-6DE2-4BDC-834A-642F13D1EE63}|adv c_1\\adv c_1.csproj|solutionrelative:adv c_1\\fixedsizelist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{072EE52E-6DE2-4BDC-834A-642F13D1EE63}|adv c_1\\adv c_1.csproj|c:\\users\\ahmed.taghyan\\source\\repos\\adv c_1\\adv c_1\\listhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{072EE52E-6DE2-4BDC-834A-642F13D1EE63}|adv c_1\\adv c_1.csproj|solutionrelative:adv c_1\\listhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{072EE52E-6DE2-4BDC-834A-642F13D1EE63}|adv c_1\\adv c_1.csproj|c:\\users\\ahmed.taghyan\\source\\repos\\adv c_1\\adv c_1\\arraylisthelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{072EE52E-6DE2-4BDC-834A-642F13D1EE63}|adv c_1\\adv c_1.csproj|solutionrelative:adv c_1\\arraylisthelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{072EE52E-6DE2-4BDC-834A-642F13D1EE63}|adv c_1\\adv c_1.csproj|c:\\users\\ahmed.taghyan\\source\\repos\\adv c_1\\adv c_1\\range.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{072EE52E-6DE2-4BDC-834A-642F13D1EE63}|adv c_1\\adv c_1.csproj|solutionrelative:adv c_1\\range.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StringHelper.cs",
+              "DocumentMoniker": "C:\\Users\\ahmed.taghyan\\source\\repos\\adv c_1\\adv c_1\\StringHelper.cs",
+              "RelativeDocumentMoniker": "adv c_1\\StringHelper.cs",
+              "ToolTip": "C:\\Users\\ahmed.taghyan\\source\\repos\\adv c_1\\adv c_1\\StringHelper.cs",
+              "RelativeToolTip": "adv c_1\\StringHelper.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T14:08:55.787Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FixedSizeList.cs",
+              "DocumentMoniker": "C:\\Users\\ahmed.taghyan\\source\\repos\\adv c_1\\adv c_1\\FixedSizeList.cs",
+              "RelativeDocumentMoniker": "adv c_1\\FixedSizeList.cs",
+              "ToolTip": "C:\\Users\\ahmed.taghyan\\source\\repos\\adv c_1\\adv c_1\\FixedSizeList.cs",
+              "RelativeToolTip": "adv c_1\\FixedSizeList.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAwwC4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T14:07:13.055Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ListHelper.cs",
+              "DocumentMoniker": "C:\\Users\\ahmed.taghyan\\source\\repos\\adv c_1\\adv c_1\\ListHelper.cs",
+              "RelativeDocumentMoniker": "adv c_1\\ListHelper.cs",
+              "ToolTip": "C:\\Users\\ahmed.taghyan\\source\\repos\\adv c_1\\adv c_1\\ListHelper.cs",
+              "RelativeToolTip": "adv c_1\\ListHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T14:04:47.573Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ArrayListhelper.cs",
+              "DocumentMoniker": "C:\\Users\\ahmed.taghyan\\source\\repos\\adv c_1\\adv c_1\\ArrayListhelper.cs",
+              "RelativeDocumentMoniker": "adv c_1\\ArrayListhelper.cs",
+              "ToolTip": "C:\\Users\\ahmed.taghyan\\source\\repos\\adv c_1\\adv c_1\\ArrayListhelper.cs",
+              "RelativeToolTip": "adv c_1\\ArrayListhelper.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAQwBgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T13:40:47.328Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Range.cs",
+              "DocumentMoniker": "C:\\Users\\ahmed.taghyan\\source\\repos\\adv c_1\\adv c_1\\Range.cs",
+              "RelativeDocumentMoniker": "adv c_1\\Range.cs",
+              "ToolTip": "C:\\Users\\ahmed.taghyan\\source\\repos\\adv c_1\\adv c_1\\Range.cs",
+              "RelativeToolTip": "adv c_1\\Range.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAwwDEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T13:39:05.096Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ahmed.taghyan\\source\\repos\\adv c_1\\adv c_1\\Program.cs",
+              "RelativeDocumentMoniker": "adv c_1\\Program.cs",
+              "ToolTip": "C:\\Users\\ahmed.taghyan\\source\\repos\\adv c_1\\adv c_1\\Program.cs*",
+              "RelativeToolTip": "adv c_1\\Program.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T13:37:46.319Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
